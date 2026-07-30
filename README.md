@@ -1,2 +1,1 @@
-# .github
-Community discussions, announcements, and open-source hub for the Posita-lang organization.
+If Rust had abandoned borrow checking at the first sign of implementation difficulty, it would be Go with better error messages.
